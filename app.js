@@ -1,4 +1,1 @@
-Dev changes
-Main changes
- dev conflict
-master change
+console.log("Hello from DevOps project");
